@@ -1,6 +1,5 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "J-TE-2-1734592-0-oresat-debug-connector") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/J-TE-2-1734592-0-oresat-debug-connector.kicad_sym") (options "") (descr ""))
 	(lib (name "psas-graphics") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/psas-graphics.kicad_sym") (options "") (descr ""))
 	(lib (name "psas-ics") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/psas-ics.kicad_sym") (options "") (descr ""))
 	(lib (name "psas-power") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/psas-power.kicad_sym") (options "") (descr ""))
@@ -14,4 +13,9 @@
 	(lib (name "U-TI-TCAN330-can-transciever") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/U-TI-TCAN330-can-transciever.kicad_sym") (options "") (descr ""))
 	(lib (name "U-TI-TPS63070x-buck-boost-regulator") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/U-TI-TPS63070x-buck-boost-regulator.kicad_sym") (options "") (descr ""))
 	(lib (name "U-Vishay-TCMT1107-optocoupler") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/U-Vishay-TCMT1107-optocoupler.kicad_sym") (options "") (descr ""))
+	(lib (name "FTSH-107-01-X-DV-K-TR") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/FTSH-107-01-X-DV-K-TR.kicad_sym") (options "") (descr ""))
+	(lib (name "TCAN3414DDFR") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/TCAN3414DDFR.kicad_sym") (options "") (descr ""))
+	(lib (name "LM4040CIM3-2") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/LM4040CIM3-2.kicad_sym") (options "") (descr ""))
+	(lib (name "MCP3564RT-E_NC") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/MCP3564RT-E_NC.kicad_sym") (options "") (descr ""))
+	(lib (name "SMBJ5360B-TP") (type "KiCad") (uri "${PSAS_LIBRARIES}/psas-symbols/SMBJ5360B-TP.kicad_sym") (options "") (descr ""))
 )
