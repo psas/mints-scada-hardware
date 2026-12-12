@@ -43,18 +43,15 @@ impl PartialEq for CanCmd {
 
 impl Eq for CanCmd {}
 
-#[embassy_executor::task]
-pub async fn handle_cmds() {
-    loop {
-        let incoming_cmd = CAN_CMD_DISPATCH_CHANNEL.receive().await;
+#[cfg(test)]
+mod test {
+    use super::*;
+    use heapless::Vec;
 
-        match incoming_cmd.kind {
-            CanCmdKind::WriteReg => {
-                info!("Write CMD: {}", incoming_cmd);
-            }
-            CanCmdKind::ReadReg => {
-                info!("Read CMD: {}", incoming_cmd);
-            }
-        }
+    #[test]
+    fn test_can_cmd_impl_ord() {
+        let cmd_higher = CanCmd::new(CanCmdKind::WriteReg, Vec::from([0; 8]));
+        let cmd_lower = CanCmd::new(CanCmdKind::ReadReg, Vec::from([0; 8]));
+        assert!(cmd_higher < cmd_lower)
     }
 }
