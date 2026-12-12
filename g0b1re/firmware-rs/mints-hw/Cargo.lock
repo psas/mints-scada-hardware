@@ -761,10 +761,18 @@ dependencies = [
  "embedded-test",
  "embedded-test-linker-script",
  "heapless",
+ "mints-lib",
  "panic-halt",
  "panic-probe",
  "portable-atomic",
  "static_cell",
+]
+
+[[package]]
+name = "mints-lib"
+version = "0.1.0"
+dependencies = [
+ "heapless",
 ]
 
 [[package]]

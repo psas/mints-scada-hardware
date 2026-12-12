@@ -1,16 +1,8 @@
 use core::cmp::Ordering;
 
-use defmt::info;
-use embassy_sync::{
-    blocking_mutex::raw::CriticalSectionRawMutex,
-    priority_channel::{Min, PriorityChannel},
-};
 use heapless::Vec;
 
-pub static CAN_CMD_DISPATCH_CHANNEL: PriorityChannel<CriticalSectionRawMutex, CanCmd, Min, 8> =
-    PriorityChannel::new();
-
-#[derive(PartialEq, PartialOrd, Eq, Ord, defmt::Format)]
+#[derive(PartialEq, PartialOrd, Eq, Ord)]
 pub enum CanCmdKind {
     // The priority of a message is determined by its discriminant
     // higher on this list == a lower discriminant == a higher priority
@@ -18,7 +10,6 @@ pub enum CanCmdKind {
     ReadReg,
 }
 
-#[derive(defmt::Format)]
 pub struct CanCmd {
     pub kind: CanCmdKind,
     pub buf: Vec<u8, 8>,

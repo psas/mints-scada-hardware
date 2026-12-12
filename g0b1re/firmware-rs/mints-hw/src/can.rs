@@ -16,9 +16,10 @@ use embassy_stm32::{
 use embassy_sync::{blocking_mutex::raw::CriticalSectionRawMutex, channel::Channel};
 use embedded_can::{Id, StandardId};
 use heapless::Vec;
+use mints_lib::cmd::{CanCmd, CanCmdKind};
 use static_cell::StaticCell;
 
-use crate::cmd::{CAN_CMD_DISPATCH_CHANNEL, CanCmd, CanCmdKind};
+use crate::cmd::CAN_CMD_DISPATCH_CHANNEL;
 
 bind_interrupts!(struct Irqs {
     TIM16_FDCAN_IT0 => can::IT0InterruptHandler<FDCAN1>;
