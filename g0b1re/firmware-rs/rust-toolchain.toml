@@ -1,6 +1,4 @@
-# This file was automatically generated.
-
 [toolchain]
-channel = "nightly"
+channel = "stable"
 components = ["rust-src", "rustfmt", "rust-analyzer"]
 targets = ["thumbv6m-none-eabi"]
