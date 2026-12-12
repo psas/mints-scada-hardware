@@ -1,7 +1,7 @@
-// This file was automatically generated.
-
 fn main() {
-    println!("cargo:rustc-link-arg-bins=--nmagic");
-    println!("cargo:rustc-link-arg-bins=-Tlink.x");
-    println!("cargo:rustc-link-arg-bins=-Tdefmt.x");
+    println!("cargo::rustc-link-arg=--nmagic");
+    println!("cargo::rustc-link-arg=-Tlink.x");
+    println!("cargo::rustc-link-arg=-Tdefmt.x");
+    println!("cargo::rustc-link-arg=-Tembedded-test.x");
+    println!("cargo::rustc-check-cfg=cfg(rust_analyzer)");
 }
