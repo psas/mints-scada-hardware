@@ -1,16 +1,8 @@
 use core::cmp::Ordering;
 
-use defmt::info;
-use embassy_sync::{
-    blocking_mutex::raw::CriticalSectionRawMutex,
-    priority_channel::{Min, PriorityChannel},
-};
 use heapless::Vec;
 
-pub static CAN_CMD_DISPATCH_CHANNEL: PriorityChannel<CriticalSectionRawMutex, CanCmd, Min, 8> =
-    PriorityChannel::new();
-
-#[derive(PartialEq, PartialOrd, Eq, Ord, defmt::Format)]
+#[derive(PartialEq, PartialOrd, Eq, Ord)]
 pub enum CanCmdKind {
     // The priority of a message is determined by its discriminant
     // higher on this list == a lower discriminant == a higher priority
@@ -18,7 +10,6 @@ pub enum CanCmdKind {
     ReadReg,
 }
 
-#[derive(defmt::Format)]
 pub struct CanCmd {
     pub kind: CanCmdKind,
     pub buf: Vec<u8, 8>,
@@ -52,18 +43,15 @@ impl PartialEq for CanCmd {
 
 impl Eq for CanCmd {}
 
-#[embassy_executor::task]
-pub async fn handle_cmds() {
-    loop {
-        let incoming_cmd = CAN_CMD_DISPATCH_CHANNEL.receive().await;
+#[cfg(test)]
+mod test {
+    use super::*;
+    use heapless::Vec;
 
-        match incoming_cmd.kind {
-            CanCmdKind::WriteReg => {
-                info!("Write CMD: {}", incoming_cmd);
-            }
-            CanCmdKind::ReadReg => {
-                info!("Read CMD: {}", incoming_cmd);
-            }
-        }
+    #[test]
+    fn test_can_cmd_impl_ord() {
+        let cmd_higher = CanCmd::new(CanCmdKind::WriteReg, Vec::from([0; 8]));
+        let cmd_lower = CanCmd::new(CanCmdKind::ReadReg, Vec::from([0; 8]));
+        assert!(cmd_higher < cmd_lower)
     }
 }
