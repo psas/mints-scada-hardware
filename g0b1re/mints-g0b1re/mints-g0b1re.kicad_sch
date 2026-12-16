@@ -9358,7 +9358,7 @@
 			)
 		)
 	)
-	(global_label "AU_POW -"
+	(global_label "AUX_POW-"
 		(shape input)
 		(at 71.12 127 0)
 		(fields_autoplaced yes)
@@ -9370,7 +9370,7 @@
 		)
 		(uuid "765c24cb-d4b5-4c2c-bfce-2fb518a9d298")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 84.0838 127 0)
+			(at 84.3257 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

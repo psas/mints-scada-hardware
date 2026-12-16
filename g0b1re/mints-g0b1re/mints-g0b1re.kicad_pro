@@ -860,7 +860,7 @@
         "uuid": "363c6546-315b-48da-9312-6a55f2557799"
       }
     ],
-    "used_designators": "IC1-2,#FLG1-9,#GND1,J2,J4-7,D788u1,R1-2,R20-28,R30-31,R209-210,H1-4,D1,D4,D217-218,#PWR2,#PWR8,#PWR48-56,#PWR228,U2-3,U6-8,C1-4,C15-20,Q1-16,TP1-2",
+    "used_designators": "TP1-2,U2-3,U6-8,C1-4,C15-20,Q1-16,D1,D4,D217-218,#PWR2,#PWR8,#PWR48-56,#PWR228,H1-4,R1-2,R20-28,R30-31,R209-210,D788u1,J2,J4-7,#GND1,#FLG1-9,IC1-2",
     "variants": [
       {
         "description": "minTS SCADA board with ADC populated",
