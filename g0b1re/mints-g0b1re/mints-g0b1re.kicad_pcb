@@ -31840,7 +31840,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
-		(path "/7b4754de-beb0-417a-824f-a2d391f032ba/875f828f-1aa8-435d-86f6-18eaf2d2e92c")
+		(path "/7b4754de-beb0-417a-824f-a2d391f032ba/d2e41b1d-7695-49c7-b0bf-15ee1192e07c")
 		(sheetname "/outputs/")
 		(sheetfile "outputs.kicad_sch")
 		(units
@@ -45167,7 +45167,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
-		(path "/7b4754de-beb0-417a-824f-a2d391f032ba/f3c2439c-5586-4e8d-83c0-ee73bac220f0")
+		(path "/7b4754de-beb0-417a-824f-a2d391f032ba/3e2c3310-89ba-4f2a-bcfc-4c3791f7a0ba")
 		(sheetname "/outputs/")
 		(sheetfile "outputs.kicad_sch")
 		(units
@@ -58476,7 +58476,7 @@
 		(property "Reference" "J3"
 			(at 2.54 -3.2 270)
 			(layer "F.SilkS")
-			(uuid "ce6735a5-1ebe-4f53-bf9d-d532cdc56040")
+			(uuid "9083e8eb-4001-49a3-b466-e81aa839541b")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -58487,7 +58487,7 @@
 		(property "Value" "Conn_01x02"
 			(at 2.54 11.2 270)
 			(layer "F.Fab")
-			(uuid "9baea32f-5f06-4ebd-b4ad-cb48e1bc1de4")
+			(uuid "32933346-0ba2-48f4-bae0-f5c9c0fdab51")
 			(effects
 				(font
 					(size 1 1)
@@ -58499,7 +58499,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78d39a29-f2be-4054-975a-4d84e794456c")
+			(uuid "7ae88db3-d09b-4c6c-bbb4-6814f97f4de9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58510,7 +58510,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8d5f962-2018-4f40-9534-6dc22c2366d3")
+			(uuid "356ca6b5-2a0a-4660-8ba0-652ca16de739")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -63886,14 +63886,6 @@
 		(uuid "3cda7950-aaa7-4d69-a2ba-48e45892cf7e")
 	)
 	(segment
-		(start 90.455 200.385)
-		(end 88.915 198.845)
-		(width 1)
-		(layer "B.Cu")
-		(net "AUX_POW-")
-		(uuid "a1ade334-61b7-4214-9f9e-910978b6c908")
-	)
-	(segment
 		(start 119.325 200.39)
 		(end 119.85 200.915)
 		(width 1)
@@ -63908,6 +63900,14 @@
 		(layer "B.Cu")
 		(net "AUX_POW-")
 		(uuid "c18947e3-65d0-4427-9e88-b1fef9ef2654")
+	)
+	(segment
+		(start 90.455 200.385)
+		(end 88.915 198.845)
+		(width 1)
+		(layer "B.Cu")
+		(net "AUX_POW-")
+		(uuid "d703849a-3210-438f-97bc-70b21a7d0803")
 	)
 	(segment
 		(start 119.315 200.385)
